@@ -1,0 +1,607 @@
+/* =======================================================
+   ESTILOS GENERALES DE LA PÁGINA
+   Define la apariencia básica del sitio web.
+======================================================= */
+
+/* Configura el cuerpo principal de la página */
+body{
+
+    /* Elimina los márgenes predeterminados del navegador */
+    margin:0;
+
+    /* Define la fuente principal utilizada en la aplicación */
+    font-family:Poppins, Arial, sans-serif;
+
+    /* Establece el color de fondo de toda la página */
+    background:#F2F6F9;
+
+}
+
+/* =======================================================
+   CONTENEDOR PRINCIPAL
+======================================================= */
+
+/* Contenedor donde se muestra toda la interfaz de DGchat */
+.contenedor{
+
+    /* Define el ancho del módulo */
+    width:420px;
+
+    /* Centra el contenedor horizontalmente */
+    margin:30px auto;
+
+    /* Color de fondo del módulo */
+    background:white;
+
+    /* Bordes redondeados */
+    border-radius:25px;
+
+    /* Agrega una sombra alrededor del módulo */
+    box-shadow:0px 10px 30px rgba(0,0,0,.15);
+
+    /* Evita que los elementos sobresalgan del contenedor */
+    overflow:hidden;
+
+}
+/* =======================================================
+   ENCABEZADO
+======================================================= */
+
+/* Configura la parte superior de la aplicación */
+.encabezado{
+
+    /* Fondo blanco */
+    background:white;
+
+    /* Color principal del texto */
+    color:#0D1B2A;
+
+    /* Línea inferior del encabezado */
+    border-bottom:1px solid #E8EEF2;
+
+    /* Centra el contenido */
+    text-align:center;
+
+    /* Espaciado interno */
+    padding:25px;
+
+}
+
+/* Configura el título principal */
+.encabezado h1{
+
+    /* Elimina el margen */
+    margin:0;
+
+}
+
+/* Configura el eslogan */
+.encabezado p{
+
+    /* Agrega separación respecto al título */
+    margin-top:8px;
+
+}
+
+/* Contenedor de la barra de búsqueda */
+.busqueda{
+
+    /* Espacio alrededor de la barra */
+    padding:18px;
+
+}
+
+/* Caja que contiene la lupa y el campo */
+.busquedaBox{
+
+    /* Organiza los elementos en una fila */
+    display:flex;
+
+    /* Centra verticalmente */
+    align-items:center;
+
+    /* Fondo */
+    background:#F7F9FB;
+
+    /* Borde */
+    border:1px solid #D7DCE2;
+
+    /* Bordes redondeados */
+    border-radius:30px;
+
+    /* Espaciado interno */
+    padding:14px 18px;
+
+}
+
+/* Configura el icono de búsqueda */
+.lupa{
+
+    /* Espacio entre la lupa y el texto */
+    margin-right:10px;
+
+    /* Color del icono */
+    color:#8A94A6;
+
+    /* Tamaño del icono */
+    font-size:15px;
+
+}
+
+/* Campo de búsqueda */
+.busquedaBox input{
+
+    /* Permite que el campo ocupe todo el espacio disponible */
+    flex:1;
+
+    /* Ocupa el 100% del ancho restante */
+    width:100%;
+
+    /* Elimina el borde del navegador */
+    border:none !important;
+
+    /* Elimina el borde al seleccionar el campo */
+    outline:none !important;
+
+    /* Elimina cualquier sombra aplicada por el navegador */
+    box-shadow:none !important;
+
+    /* Hace transparente el fondo del campo */
+    background:transparent !important;
+
+    /* Elimina la apariencia predeterminada del navegador */
+    appearance:none;
+
+    /* Compatibilidad con navegadores basados en WebKit */
+    -webkit-appearance:none;
+
+    /* Compatibilidad con Mozilla Firefox */
+    -moz-appearance:none;
+
+    /* Elimina los bordes redondeados propios del navegador */
+    border-radius:0;
+
+    /* Elimina el espacio interno */
+    padding:0;
+
+    /* Elimina márgenes */
+    margin:0;
+
+    /* Define el tipo de letra */
+    font-family:Poppins, Arial, sans-serif;
+
+    /* Define el tamaño del texto */
+    font-size:14px;
+
+}
+/* =======================================================
+   MENÚ PRINCIPAL
+   Permite acceder a las diferentes secciones de DGchat.
+======================================================= */
+
+.menu{
+
+    /* Organiza las opciones del menú en una fila */
+    display:flex;
+
+    /* Distribuye uniformemente las opciones */
+    justify-content:space-around;
+
+    /* Centra verticalmente el contenido */
+    align-items:center;
+
+    /* Espaciado interno */
+    padding:15px 20px;
+
+    /* Línea inferior */
+    border-bottom:1px solid #ECECEC;
+
+}
+
+.menu span{
+
+    /* Cambia el cursor al pasar sobre la opción */
+    cursor:pointer;
+
+    /* Hace el texto un poco más grueso */
+    font-weight:600;
+
+    /* Color principal */
+    color:#0D1B2A;
+
+    /* Espacio inferior */
+    padding-bottom:10px;
+
+    /* Tamaño de la fuente */
+    font-size:15px;
+
+}
+
+.activo{
+
+    /* Resalta la opción seleccionada */
+    color:#1CC5D9;
+
+    /* Línea inferior del elemento activo */
+    border-bottom:3px solid #1CC5D9;
+
+}
+
+.listaChats{
+
+    /* Espaciado interno de la lista */
+    padding:15px;
+
+}
+
+.chat{
+
+    /* Organiza el contenido horizontalmente */
+    display:flex;
+
+    /* Separa la información y la hora */
+    justify-content:space-between;
+
+    /* Centra verticalmente */
+    align-items:center;
+
+    /* Espaciado interno */
+    padding:15px;
+
+    /* Línea divisoria */
+    border-bottom:1px solid #eee;
+
+}
+
+/* Nombre del contacto */
+.chat h3{
+
+    /* Elimina el margen predeterminado */
+    margin:0;
+
+}
+
+/* Último mensaje de la conversación */
+.chat p{
+
+    /* Agrega un pequeño espacio superior */
+    margin:5px 0 0 0;
+
+    /* Color del texto */
+    color:#666;
+
+}
+
+/* =======================================================
+   LOGO Y ENCABEZADO
+   Configura el logotipo y la información principal.
+======================================================= */
+.logoArea{
+
+    /* Color principal del texto */
+    color:#0D1B2A;
+
+    /* Organiza el logo y el texto en una fila */
+    display:flex;
+
+    /* Centra verticalmente */
+    align-items:center;
+
+    /* Espacio entre el logo y el texto */
+    gap:15px;
+
+}
+
+.logoArea img{
+
+    /* Ancho del logotipo */
+    width:65px;
+
+    /* Alto del logotipo */
+    height:65px;
+
+}
+
+.logoArea h1{
+
+    /* Elimina el margen */
+    margin:0;
+
+    /* Alinea el texto a la izquierda */
+    text-align:left;
+
+}
+
+.logoArea p{
+
+    /* Color del eslogan */
+    color:#666;
+
+    /* Separación respecto al título */
+    margin-top:5px;
+
+    /* Alineación */
+    text-align:left;
+
+    /* Tamaño de la fuente */
+    font-size:13px;
+
+}
+/* =======================================================
+   INFORMACIÓN DE CADA CONVERSACIÓN
+======================================================= */
+.infoChat{
+
+    /* Organiza el avatar y el texto horizontalmente */
+    display:flex;
+
+    /* Centra verticalmente */
+    align-items:center;
+
+    /* Espacio entre los elementos */
+    gap:15px;
+
+}
+
+.avatar{
+
+    /* Ancho de la fotografía */
+    width:52px;
+
+    /* Alto de la fotografía */
+    height:52px;
+
+    /* Hace la imagen circular */
+    border-radius:50%;
+
+    /* Ajusta la imagen al contenedor */
+    object-fit:cover;
+
+    /* Color de fondo si no existe imagen */
+    background:#EAEAEA;
+
+}
+
+.textoChat h3{
+
+    /* Elimina el margen */
+    margin:0;
+
+    /* Tamaño del nombre */
+    font-size:18px;
+
+}
+
+.textoChat p{
+
+    /* Separación superior */
+    margin-top:5px;
+
+    /* Color del mensaje */
+    color:#666;
+
+    /* Tamaño del texto */
+    font-size:14px;
+
+}
+/* =======================================================
+   BARRA SUPERIOR
+   Organiza el logo y los accesos rápidos.
+======================================================= */
+.barraSuperior{
+
+    /* Organiza los elementos horizontalmente */
+    display:flex;
+
+    /* Separa el logo de los iconos */
+    justify-content:space-between;
+
+    /* Centra verticalmente */
+    align-items:center;
+
+}
+
+.iconosSuperior{
+
+    /* Tamaño de los iconos */
+    font-size:22px;
+
+    /* Color principal */
+    color:#0D1B2A;
+
+    /* Cursor de mano */
+    cursor:pointer;
+
+}
+/* =======================================================
+   EFECTOS VISUALES
+   Agrega animaciones e interacciones al pasar el cursor.
+======================================================= */
+.chat:hover{
+
+    /* Cambia ligeramente el color de fondo */
+    background:#F5FAFC;
+
+    /* Cambia el cursor */
+    cursor:pointer;
+
+    /* Aplica una transición suave */
+    transition:.3s;
+
+}
+/* Produce un ligero movimiento del chat al pasar el cursor */
+.chat{
+
+    /* Suaviza los movimientos del chat */
+    transition:.3s;
+
+}
+
+.chat:hover{
+
+    /* Desplaza ligeramente el chat hacia la derecha */
+    transform:translateX(3px);
+
+}
+/* Texto de ayuda dentro de la barra de búsqueda */
+.busquedaBox input::placeholder{
+
+    /* Color del texto */
+    color:#9AA6B2;
+
+}
+
+/* Resalta la barra cuando el usuario escribe */
+.busquedaBox:focus-within{
+
+    /* Cambia el color del borde */
+    border-color:#1CC5D9;
+
+    /* Agrega un brillo suave */
+    box-shadow:0 0 6px rgba(28,197,217,.20);
+
+    /* Transición suave */
+    transition:.25s;
+
+}
+
+/* =======================================================
+   ESTADO DEL MENSAJE
+   Muestra el indicador de lectura y la hora del mensaje.
+======================================================= */
+
+/* Contenedor del estado del mensaje */
+.estadoMensaje{
+
+    /* Organiza los elementos en columna */
+    display:flex;
+
+    /* Alinea los elementos al lado derecho */
+    align-items:flex-end;
+
+    /* Separa ligeramente el indicador y la hora */
+    gap:4px;
+
+}
+
+/* Indicador de lectura de DGchat */
+.visto{
+
+    /* Color azul característico de DGchat */
+    color:#1CC5D9;
+
+    /* Tamaño del indicador */
+    font-size:14px;
+
+    /* Hace el texto un poco más grueso */
+    font-weight:bold;
+
+}
+
+/* Hora del mensaje */
+.hora{
+
+    /* Color gris */
+    color:#8A94A6;
+
+    /* Tamaño de la fuente */
+    font-size:12px;
+
+}
+/* ======================================================
+   BARRA DE NAVEGACIÓN INFERIOR
+====================================================== */
+
+/* Contenedor principal de la barra */
+.barraInferior{
+
+    /* Mantiene los botones uno al lado del otro */
+    display:flex;
+
+    /* Distribuye los botones uniformemente */
+    justify-content:space-around;
+
+    /* Centra verticalmente */
+    align-items:center;
+
+    /* Color de fondo */
+    background:#fff;
+
+    /* Línea superior */
+    border-top:1px solid #E5E7EB;
+
+    /* Espacio interno */
+    padding:10px 0;
+
+}
+
+/* Botones normales */
+.botonInferior{
+
+    /* Coloca icono y texto en columna */
+    display:flex;
+
+    flex-direction:column;
+
+    /* Centra el contenido */
+    align-items:center;
+
+    justify-content:center;
+
+    /* Color del texto */
+    color:#0D1B2A;
+
+    /* Tamaño del texto */
+    font-size:11px;
+
+    /* Cursor de mano */
+    cursor:pointer;
+
+}
+
+/* Iconos */
+.botonInferior span{
+
+    /* Tamaño del icono */
+    font-size:20px;
+
+    /* Espacio entre el icono y el texto */
+    margin-bottom:4px;
+
+}
+
+/* Botón central */
+.botonCentro{
+
+    /* Define el ancho */
+    width:52px;
+
+    /* Define el alto */
+    height:52px;
+
+    /* Hace el botón circular */
+    border-radius:50%;
+
+    /* Color principal de DGchat */
+    background:#11C5D9;
+
+    /* Color del símbolo */
+    color:white;
+
+    /* Tamaño del símbolo + */
+    font-size:32px;
+
+    /* Centra el contenido */
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    /* Hace el símbolo más grueso */
+    font-weight:bold;
+
+    /* Cambia el cursor */
+    cursor:pointer;
+
+}
